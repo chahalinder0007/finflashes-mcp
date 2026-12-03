@@ -60,23 +60,26 @@ claude mcp add --transport http finflashes https://mcp.finflashes.com/mcp
 
 | Tool | What it does |
 |---|---|
-| `list_datasets` | The datasets available on your plan, with what each holds and its date coverage. |
-| `get_releases` | Statistics as first published, with scheduled release time (UTC and IST), recorded time and the press-release quote. |
-| `get_calendar` | Upcoming Indian and US releases with their scheduled times. |
-| `get_table` | Data tables such as monthly CPI and IIP series and FII/DII flows. |
-| `get_daily_prices` | Daily prices for Indian listed securities (paid plans). |
-| `get_minute_bars` | One-minute price bars (paid plans). |
-| `search_news` | Market news summaries by words, stock symbol and date (paid plans). |
+| `list_datasets` | The datasets your plan can use: what each holds, its columns and its date coverage. It uses no request. |
+| `get_releases` | Statistics as first published, with the scheduled release time (UTC and IST), when FinFlashes recorded the number and, for India, the sentence from the official press release. |
+| `get_calendar` | The release calendar for India and the US between two dates, with scheduled times in IST and the actual value once it's out. |
+| `get_table` | Rows from a data table, such as India's first prints and CPI and industrial production as they stand today. Pro adds flows, holdings, mutual funds and index closes. |
+| `search_news` | Pro: market news summaries by words, stock symbol and date. On a plan without news it says so and uses no request. |
+| `show_india_macro_dashboard` | An interactive dashboard of India's CPI inflation, industrial production and GDP growth as first published, the latest US figures and the next releases. Hosts that can't show it get a text summary. |
 
-All tools are read-only. Which datasets you see depends on your plan.
+Pro also adds end of day prices and a chart of FII and DII flows, and Pro Plus adds minute prices after the close. All
+tools are read-only. Which datasets and tools you see depends on your plan.
 
 ## Plans
 
-- **Free:** 5 requests a day and the last 6 months of data, no card.
-- **Pro:** ₹300 + ₹54 GST = ₹354 a month: 200 requests a day and the full history.
-- **Pro Plus:** more data and a higher limit. See https://finflashes.com/plans.
+The Free plan needs no card. What each plan includes and what it costs: https://finflashes.com/plans
 
-Paid plans are sold to customers in India. Every payment comes with a GST invoice.
+News search is on Pro. Paid plans are sold to customers in India. Every payment comes with a GST invoice.
+
+## Claude skill
+
+The [`finflashes-india-markets`](finflashes-india-markets/) folder holds a free Claude skill that teaches Claude how to
+answer Indian market questions with the FinFlashes connector. How to add it: https://finflashes.com/mcp#skill
 
 ## About this repository
 
