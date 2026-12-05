@@ -30,17 +30,36 @@ Type these into your assistant once FinFlashes is connected. All of the first fo
 - Using FinFlashes, chart India's industrial production growth every month since 2013 as bars, and mark the lockdown. *(Pro: full history)*
 - Using FinFlashes, make a heatmap of India's CPI inflation by month and year. *(Pro: full history)*
 
-## Connect
+## Setup
 
-It takes about a minute. The Free plan needs no card.
+There is nothing to install: FinFlashes is a hosted server. Add the address below to your app, then sign in with a
+FinFlashes account. It takes about a minute, and the Free plan needs no card.
 
-**Claude** (claude.ai, then also the desktop and phone apps)
+| Setting | Value |
+|---|---|
+| Server address | `https://mcp.finflashes.com/mcp` |
+| Transport | Streamable HTTP |
+| Authentication | OAuth (sign in with your FinFlashes account) |
+
+### Claude (claude.ai, then also the desktop and phone apps)
+
 1. Open claude.ai/settings/connectors.
 2. Click Add, then Add custom connector.
 3. Name it FinFlashes, paste `https://mcp.finflashes.com/mcp` and click Continue.
 4. Sign in with your FinFlashes account and allow access.
 
-**ChatGPT** (chatgpt.com on a computer)
+### Claude Code
+
+```bash
+claude mcp add --transport http finflashes https://mcp.finflashes.com/mcp
+```
+
+Then run `/mcp` inside Claude Code and sign in to FinFlashes when asked.
+
+### ChatGPT (chatgpt.com on a computer)
+
+Step by step guide with pictures: https://finflashes.com/mcp/chatgpt
+
 1. Open chatgpt.com/plugins.
 2. Click Add, then Add custom MCP server.
 3. Name it FinFlashes and paste `https://mcp.finflashes.com/mcp`. Leave Authentication on OAuth.
@@ -48,13 +67,13 @@ It takes about a minute. The Free plan needs no card.
 5. Click Continue to FinFlashes, sign in and click Allow ChatGPT.
 6. In a chat, type @FinFlashes before your question.
 
-**Grok:** grok.com/connectors, New Connector, then Custom, and paste the same address.
+### Grok
 
-**Claude Code**
+Open grok.com/connectors, click New Connector, then Custom, and paste `https://mcp.finflashes.com/mcp`.
 
-```bash
-claude mcp add --transport http finflashes https://mcp.finflashes.com/mcp
-```
+### Any other MCP app
+
+Add a remote MCP server with the address, transport and authentication in the table above.
 
 ## Tools
 
@@ -89,3 +108,8 @@ FinFlashes and is not open source. Data comes from official and licensed sources
 FinFlashes reports what was published and when. It is information only, not investment advice.
 
 Questions and support: support@finflashes.com
+
+## License
+
+The files in this repository (this README, the Claude skill and its docs) are under the [MIT License](LICENSE). The
+FinFlashes server and its data are not covered by it.
