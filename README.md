@@ -50,11 +50,9 @@ FinFlashes account. It takes about a minute, and the Free plan needs no card.
 
 ### Claude Code
 
-```bash
-claude mcp add --transport http finflashes https://mcp.finflashes.com/mcp
-```
-
-Then run `/mcp` inside Claude Code and sign in to FinFlashes when asked.
+1. Add FinFlashes in Claude on the web first, using the Claude steps above.
+2. Claude Code signed in with the same Claude account picks it up by itself.
+3. To check, type `/mcp` in Claude Code and look for FinFlashes.
 
 ### ChatGPT (chatgpt.com on a computer)
 
@@ -71,9 +69,10 @@ Step by step guide with pictures: https://finflashes.com/mcp/chatgpt
 
 Open grok.com/connectors, click New Connector, then Custom, and paste `https://mcp.finflashes.com/mcp`.
 
-### Any other MCP app
+### Other MCP apps
 
-Add a remote MCP server with the address, transport and authentication in the table above.
+Other apps can list the tools, but signing in works only in Claude, ChatGPT and Grok for now. If you'd like FinFlashes in
+another app, write to support@finflashes.com.
 
 ## Tools
 
