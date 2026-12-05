@@ -82,12 +82,13 @@ Add a remote MCP server with the address, transport and authentication in the ta
 | `list_datasets` | The datasets your plan can use: what each holds, its columns and its date coverage. It uses no request. |
 | `get_releases` | Statistics as first published, with the scheduled release time (UTC and IST), when FinFlashes recorded the number and, for India, the sentence from the official press release. |
 | `get_calendar` | The release calendar for India and the US between two dates, with scheduled times in IST and the actual value once it's out. |
-| `get_table` | Rows from a data table, such as India's first prints and CPI and industrial production as they stand today. Pro adds flows, holdings, mutual funds and index closes. |
+| `get_table` | Rows from a data table, such as India's first prints and CPI and industrial production as they stand today. Pro adds index closes, FII and DII flows, foreign investor holdings, mutual fund flows and more economic data. |
 | `search_news` | Pro: market news summaries by words, stock symbol and date. On a plan without news it says so and uses no request. |
 | `show_india_macro_dashboard` | An interactive dashboard of India's CPI inflation, industrial production and GDP growth as first published, the latest US figures and the next releases. Hosts that can't show it get a text summary. |
 
-Pro also adds end of day prices and a chart of FII and DII flows, and Pro Plus adds minute prices after the close. All
-tools are read-only. Which datasets and tools you see depends on your plan.
+Pro also adds end of day prices and a chart of FII and DII flows. Pro Plus adds minute prices after the close, more
+macro indicators and a global economic calendar. The full list is at https://finflashes.com/plans. All tools are
+read-only. Which datasets and tools you see depends on your plan.
 
 ## Plans
 
