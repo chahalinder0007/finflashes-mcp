@@ -82,7 +82,7 @@ another app, write to support@finflashes.com.
 | `get_releases` | Statistics as first published, with the scheduled release time (UTC and IST), when FinFlashes recorded the number and, for India, the sentence from the official press release. |
 | `get_calendar` | The release calendar for India and the US between two dates, with scheduled times in IST and the actual value once it's out. |
 | `get_table` | Rows from a data table, such as India's first prints and CPI and industrial production as they stand today. Pro adds index closes, FII and DII flows, foreign investor holdings, mutual fund flows and more economic data. |
-| `search_news` | Pro: market news summaries by words, stock symbol and date. On a plan without news it says so and uses no request. |
+| `search_news` | Market news summaries by words, stock symbol and date. One search a day on Free; within the daily requests on Pro. |
 | `show_india_macro_dashboard` | An interactive dashboard of India's CPI inflation, industrial production and GDP growth as first published, the latest US figures and the next releases. Hosts that can't show it get a text summary. |
 | `get_company_links` | How a listed Indian company is linked: its sector and business group, the companies it competes with, the inputs it buys, the regions it earns revenue in and the currency pairs it does business in, each with a short reason. One company per call, for the about 250 companies with stock futures and options. From FinFlashes research on public company information. It may be incomplete. |
 
@@ -94,7 +94,7 @@ read-only. Which datasets and tools you see depends on your plan.
 
 The Free plan needs no card. What each plan includes and what it costs: https://finflashes.com/plans
 
-News search is on Pro. Paid plans are sold to customers in India. Every payment comes with a GST invoice.
+Free includes one news search a day; Pro searches within its daily requests. Paid plans are sold to customers in India. Every payment comes with a GST invoice.
 
 ## Claude skill
 
